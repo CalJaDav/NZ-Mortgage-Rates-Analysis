@@ -1,0 +1,5 @@
+polars
+fastexcel
+matplotlib
+numpy
+polars-random
